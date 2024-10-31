@@ -1,3 +1,2 @@
 [Installation](./Installation)
-
 [Usage](./Usage)
