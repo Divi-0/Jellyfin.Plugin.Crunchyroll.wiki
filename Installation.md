@@ -5,7 +5,7 @@
 4. Go to the configuration page of the "Crunchyroll" plugin ``Plugins -> My Plugins -> Crunchyroll``
 5. Enter the FlareSolverr URL (Example: `http://localhost:1234`)
 6. Optional but recommended: Enter the path with your anime collection you want to scan (Example: `/mnt/Anime`)
-7. Edit your folder structures, to have alle features [Usage](./Usage)
+7. Edit your folder structures, to have alle features [Usage](./Usage#folder-structure)
 
 ## Basic config
 
