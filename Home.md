@@ -1,2 +1,2 @@
-[Installation](./Installation)
-[Usage](./Usage)
+* [Installation](./Installation)
+* [Usage](./Usage)
