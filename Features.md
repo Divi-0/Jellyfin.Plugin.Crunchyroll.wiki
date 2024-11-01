@@ -16,3 +16,7 @@ The archived page always contains 5 Reviews, so there can only be 5 reviews in t
 
 #### Comments from WaybackMachine
 At the bottom of the episode details page.<br>
+Comments that were originally tagged as spoiler can not be displayed, because the text is not present in the archived page/version.
+
+![gwagwahtj](https://github.com/user-attachments/assets/aeb7d18e-9dcf-460a-9de7-32176226262b)
+
