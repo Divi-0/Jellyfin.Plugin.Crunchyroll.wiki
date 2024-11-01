@@ -3,6 +3,7 @@
 ![image](https://github.com/user-attachments/assets/dc2d618e-ec98-47e1-a7f0-584795d7a819)
 
 #### Reviews from WaybackMachine
+At the bottom of the series details page.<br>
 The archived page always contains only 5 Reviews, so there can only be 5 reviews in total.
 
 ![dwafgweafgefesfes1](https://github.com/user-attachments/assets/b854afda-c2c7-45b5-b4fc-4752481802ca)
@@ -14,3 +15,4 @@ The archived page always contains only 5 Reviews, so there can only be 5 reviews
 
 
 #### Comments from WaybackMachine
+At the bottom of the episode details page.<br>
