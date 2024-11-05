@@ -22,8 +22,8 @@ Here is an example for `One Piece` & `Attack on Titan`
 ```
 One Piece/
 ├─ Season 1/
-│  ├─ S01E01
-│  ├─ S01E02
+│  ├─ S01E0001
+│  ├─ S01E0002
 ├─ Season 2/
 ├─ Season .../
 ├─ ONE PIECE FAN LETTER/
