@@ -22,23 +22,23 @@ Here is an example for `One Piece` & `Attack on Titan`
 ```
 One Piece/
 ├─ Season 1/
-│  ├─ Episode 1
-│  ├─ Episode 2
+│  ├─ S01E01
+│  ├─ S01E02
 ├─ Season 2/
 ├─ Season .../
 ├─ ONE PIECE FAN LETTER/
-│  ├─ Episode 1124
+│  ├─ E1124
 ```
 
 ```
 Attack on Titan/
 ├─ Season 1/
-│  ├─ Episode 1
-│  ├─ Episode 2
+│  ├─ S01E01
+│  ├─ S01E02
 ├─ Season 2/
 ├─ Season .../
 ├─ Attack on Titan OADs/
-│  ├─ Episode 1
+│  ├─ E01
 ```
 
 #### _Decimal episode numbers_
