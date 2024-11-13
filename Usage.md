@@ -1,6 +1,6 @@
 ## Folder structure
 To assign the Crunchyroll series and episodes to the Jellyfin items, the folder structure must be adapted to the Crunchyroll structure.
-There are several rules that must be followed.
+There are some rules that must be followed.
 
 #### _Seasons with the same season-number_
 Some Seasons have the same season-number, in that case create a duplicate folder for the same season.
