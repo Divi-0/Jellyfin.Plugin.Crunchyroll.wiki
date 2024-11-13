@@ -41,10 +41,10 @@ Attack on Titan/
 │  ├─ E01
 ```
 
-#### _Examples_
+#### _Full Examples_
 
 <details>
-  <summary>One Piece Folder Structure</summary>
+  <summary>One Piece</summary>
   
 ```
 └───One Piece
