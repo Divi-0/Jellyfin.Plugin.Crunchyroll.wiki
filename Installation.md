@@ -1,11 +1,9 @@
 ## Steps
 1. In the Jellyfin Dashboard select the `Plugins -> Repositories` Tab and add the manifest `https://raw.githubusercontent.com/Divi-0/Jellyfin.Plugin.Crunchyroll/refs/heads/main/manifest.json`
 2. Go to the `Catalog` and install `"Crunchyroll"`
-3. The Requests to the Crunchyroll API need to bypass a bot detection. Install FlareSolverr via https://github.com/FlareSolverr/FlareSolverr?tab=readme-ov-file#installation
-4. Go to the configuration page of the "Crunchyroll" plugin ``Plugins -> My Plugins -> Crunchyroll``
-5. Enter the FlareSolverr URL (Example: `http://localhost:1234`)
-6. Optional but recommended: Enter the path with your anime collection you want to scan (Example: `/mnt/Anime`)
-7. Edit your folder structures, to have all features working [Usage](./Usage#folder-structure)
+3. Optional but recommended: Go to the configuration page of the "Crunchyroll" plugin ``Plugins -> My Plugins -> Crunchyroll``
+<br>3.1. Enter the path with your anime collection you want to scan (Example: `/mnt/Anime`)
+4. Change your folder structure to reflect the structure of Crunchyroll [Usage](./Usage#folder-structure)
 
 ## Basic config
 
