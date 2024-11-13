@@ -41,7 +41,7 @@ Attack on Titan/
 │  ├─ E01
 ```
 
-#### _Full Examples_
+#### _Complete Examples_
 
 <details>
   <summary>One Piece</summary>
