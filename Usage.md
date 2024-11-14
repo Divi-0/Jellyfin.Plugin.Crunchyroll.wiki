@@ -1232,5 +1232,126 @@ Attack on Titan/
   
 </details>
 
+<details>
+  <summary>Sword Art Online</summary>
+  
+```
+├───Alicization War of Underworld
+│       E01.mp4
+│       E02.mp4
+│       E03.mp4
+│       E04.mp4
+│       E05.mp4
+│       E06.mp4
+│       E07.mp4
+│       E08.mp4
+│       E09.mp4
+│       E10.mp4
+│       E11.mp4
+│       E12.mp4
+│       E13.mp4
+│       E14.mp4
+│       E15.mp4
+│       E16.mp4
+│       E17.mp4
+│       E18.mp4
+│       E19.mp4
+│       E20.mp4
+│       E21.mp4
+│       E22.mp4
+│       E23.mp4
+│
+├───Season 1
+│       S1E0001.mp4
+│       S1E0002.mp4
+│       S1E0003.mp4
+│       S1E0004.mp4
+│       S1E0005.mp4
+│       S1E0006.mp4
+│       S1E0007.mp4
+│       S1E0008.mp4
+│       S1E0009.mp4
+│       S1E0010.mp4
+│       S1E0011.mp4
+│       S1E0012.mp4
+│       S1E0013.mp4
+│       S1E0014.mp4
+│       S1E0015.mp4
+│       S1E0016.mp4
+│       S1E0017.mp4
+│       S1E0018.mp4
+│       S1E0019.mp4
+│       S1E0020.mp4
+│       S1E0021.mp4
+│       S1E0022.mp4
+│       S1E0023.mp4
+│       S1E0024.mp4
+│       S1E0025.mp4
+│
+├───Season 2
+│       S2E0001.mp4
+│       S2E0002.mp4
+│       S2E0003.mp4
+│       S2E0004.mp4
+│       S2E0005.mp4
+│       S2E0006.mp4
+│       S2E0007.mp4
+│       S2E0008.mp4
+│       S2E0009.mp4
+│       S2E0010.mp4
+│       S2E0011.mp4
+│       S2E0012.mp4
+│       S2E0013.mp4
+│       S2E0014.mp4
+│       S2E0015.mp4
+│       S2E0016.mp4
+│       S2E0017.mp4
+│       S2E0018.mp4
+│       S2E0019.mp4
+│       S2E0020.mp4
+│       S2E0021.mp4
+│       S2E0022.mp4
+│       S2E0023.mp4
+│       S2E0024.mp4
+│       S2E14.5.mp4
+│
+├───Season 3
+│       S3E0001.mp4
+│       S3E0002.mp4
+│       S3E0003.mp4
+│       S3E0004.mp4
+│       S3E0005.mp4
+│       S3E0006.mp4
+│       S3E0007.mp4
+│       S3E0008.mp4
+│       S3E0009.mp4
+│       S3E0010.mp4
+│       S3E0011.mp4
+│       S3E0012.mp4
+│       S3E0013.mp4
+│       S3E0014.mp4
+│       S3E0015.mp4
+│       S3E0016.mp4
+│       S3E0017.mp4
+│       S3E0018.mp4
+│       S3E0019.mp4
+│       S3E0020.mp4
+│       S3E0021.mp4
+│       S3E0022.mp4
+│       S3E0023.mp4
+│       S3E0024.mp4
+│
+├───Sword Art Online the Movie -Ordinal Scale-
+│       Ordinal Scale.mp4
+│
+├───Sword Art Online the Movie -Progressive- Aria of a Starless Night
+│       Sword Art Online the Movie -Progressive- Aria of a Starless Night.mp4
+│
+└───Sword Art Online the Movie -Progressive- Scherzo of Deep Night
+        Sword Art Online the Movie -Progressive- Scherzo.mp4
+```
+  
+</details>
+
 ## Select Metadata Language
 The plugin uses the metadata language that was set in Jellyfin. Refer to the Jellyfin documentation.
