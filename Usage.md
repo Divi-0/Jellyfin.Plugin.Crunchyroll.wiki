@@ -6,7 +6,7 @@ There are some rules that must be followed.
 
 **_Seasons with the same season-number_** <br>
 Some Seasons have the same season-number, in that case create a duplicate folder for the same season.
-Here is an example for `One Piece`
+Here is an example for `One Piece` (Notice: Swort Art Online: `S3: Sword Art Online Alicization` & `S3: Sword Art Online Alicization War of Underworld` do not match this rule, so don't create duplicate season folders for them)
 ```
 One Piece/
 ├─ Season .../
