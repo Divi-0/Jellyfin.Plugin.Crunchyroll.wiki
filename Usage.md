@@ -2,7 +2,7 @@
 To assign the Crunchyroll series and episodes to the Jellyfin items, the folder structure must be adapted to the Crunchyroll structure.
 There are some rules that must be followed.
 
-#### _Seasons with the same season-number_
+**_Seasons with the same season-number_** <br>
 Some Seasons have the same season-number, in that case create a duplicate folder for the same season.
 Here is an example for `One Piece` & `Attack on Titan`
 ```
@@ -14,7 +14,7 @@ One Piece/
 ```
 
 
-#### _Season without a season-number_
+**_Season without a season-number_** <br>
 Some series have seasons without a season-number, like `Attack on Titan` or `One Piece`. 
 In that case the `Season`-folder has to be named to the exact Crunchyroll-Season-Name.
 
@@ -41,7 +41,7 @@ Attack on Titan/
 │  ├─ E01
 ```
 
-#### _Complete Examples_
+**_Complete Examples_** <br>
 
 <details>
   <summary>One Piece</summary>
