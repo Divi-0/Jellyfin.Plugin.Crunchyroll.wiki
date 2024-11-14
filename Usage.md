@@ -4,7 +4,7 @@ The Plugin runs as a post task on a library scan, so to get the metadata from Cr
 Crunchyroll has some clusterfuck season-numbers, some are correct, some are completely off, almost every big series is different. To assign the Crunchyroll series and episodes to the Jellyfin items, the folder structure must be adapted to the Crunchyroll structure.
 There are some rules that must be followed.
 
-**_Seasons with the same season-number_** <br>
+**_Seasons with the same season-number and continuous episode numbers_** <br>
 Some Seasons have the same season-number, in that case create a duplicate folder for the same season.
 Here is an example for `One Piece` (Notice: Swort Art Online: `S3: Sword Art Online Alicization` & `S3: Sword Art Online Alicization War of Underworld` do not match this rule, so don't create duplicate season folders for them)
 ```
