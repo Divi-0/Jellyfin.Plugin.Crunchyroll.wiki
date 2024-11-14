@@ -1229,3 +1229,6 @@ Attack on Titan/
 ```
   
 </details>
+
+## Select Metadata Language
+The plugin uses the metadata language that was set in Jellyfin. Refer to the Jellyfin documentation.
