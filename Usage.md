@@ -6,7 +6,7 @@ There are some rules that must be followed.
 
 **_Seasons with the same season-number_** <br>
 Some Seasons have the same season-number, in that case create a duplicate folder for the same season.
-Here is an example for `One Piece` & `Attack on Titan`
+Here is an example for `One Piece`
 ```
 One Piece/
 ├─ Season .../
