@@ -1,7 +1,7 @@
 The Plugin runs as a post task on a library scan, so to get the metadata from Crunchyroll just run a library scan. The first scan can take multiple minutes or even hours, depending on your collection size. (On a test with 1000 episodes, the scan took 30min)
 
 ## Folder structure
-To assign the Crunchyroll series and episodes to the Jellyfin items, the folder structure must be adapted to the Crunchyroll structure.
+Crunchyroll has some clusterfuck season-numbers, some are correct, some are completely off, almost every big series is different. To assign the Crunchyroll series and episodes to the Jellyfin items, the folder structure must be adapted to the Crunchyroll structure.
 There are some rules that must be followed.
 
 **_Seasons with the same season-number_** <br>
