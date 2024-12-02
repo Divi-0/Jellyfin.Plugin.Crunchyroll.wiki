@@ -1353,5 +1353,610 @@ Attack on Titan/
   
 </details>
 
+<details>
+  <summary>Blue Exorcist</summary>
+
+```
+├───Season 3 - (1) Shimane Illuminati Saga
+│       S03E01.mp4
+│       S03E02.mp4
+│       S03E03.mp4
+│       S03E04.mp4
+│       S03E05.mp4
+│       S03E06.mp4
+│       S03E07.mp4
+│       S03E08.mp4
+│       S03E09.mp4
+│       S03E10.mp4
+│       S03E11.mp4
+│       S03E12.mp4
+│
+└───Season 3 - (2) Beyond the Snow Saga
+        S03E01.mp4
+        S03E02.mp4
+        S03E03.mp4
+        S03E04.mp4
+        S03E05.mp4
+        S03E06.mp4
+```
+
+</details>
+
+<details>
+  <summary>CARDFIGHT!! VANGUARD overDress</summary>
+
+```
+├───CARDFIGHT!! VANGUARD Divinez Season 2
+│       E01.mp4
+│       E02.mp4
+│       E03.mp4
+│       E04.mp4
+│       E05.mp4
+│       E06.mp4
+│       E07.mp4
+│       E08.mp4
+│       E09.mp4
+│       E10.mp4
+│       E11.mp4
+│       E12.mp4
+│       E13.mp4
+│
+├───Season 1
+│       S01E0001.mp4
+│       S01E0002.mp4
+│       S01E0003.mp4
+│       S01E0004.mp4
+│       S01E0005.mp4
+│       S01E0006.mp4
+│       S01E0007.mp4
+│       S01E0008.mp4
+│       S01E0009.mp4
+│       S01E0010.mp4
+│       S01E0011.mp4
+│       S01E0012.mp4
+│       S01E0013.mp4
+│       S01E0014.mp4
+│       S01E0015.mp4
+│       S01E0016.mp4
+│       S01E0017.mp4
+│       S01E0018.mp4
+│       S01E0019.mp4
+│       S01E0020.mp4
+│       S01E0021.mp4
+│       S01E0022.mp4
+│       S01E0023.mp4
+│       S01E0024.mp4
+│       S01E0025.mp4
+│
+├───Season 1 - CARDFIGHT!! VANGUARD will+Dress
+│       E01.mp4
+│       E02.mp4
+│       E03.mp4
+│       E04.mp4
+│       E05.mp4
+│       E06.mp4
+│       E07.mp4
+│       E08.mp4
+│       E09.mp4
+│       E10.mp4
+│       E11.mp4
+│       E12.mp4
+│       E13.mp4
+│
+├───Season 2
+│       S02E0001.mp4
+│       S02E0002.mp4
+│       S02E0003.mp4
+│       S02E0004.mp4
+│       S02E0005.mp4
+│       S02E0006.mp4
+│       S02E0007.mp4
+│       S02E0008.mp4
+│       S02E0009.mp4
+│       S02E0010.mp4
+│       S02E0011.mp4
+│       S02E0012.mp4
+│       S02E0013.mp4
+│
+├───Season 3
+│       S03E0001.mp4
+│       S03E0002.mp4
+│       S03E0003.mp4
+│       S03E0004.mp4
+│       S03E0005.mp4
+│       S03E0006.mp4
+│       S03E0007.mp4
+│       S03E0008.mp4
+│       S03E0009.mp4
+│       S03E0010.mp4
+│       S03E0011.mp4
+│       S03E0012.mp4
+│       S03E0013.mp4
+│
+└───Season 4
+        S04E0001.mp4
+        S04E0002.mp4
+        S04E0003.mp4
+        S04E0004.mp4
+        S04E0005.mp4
+        S04E0006.mp4
+        S04E0007.mp4
+        S04E0008.mp4
+        S04E0009.mp4
+        S04E0010.mp4
+        S04E0011.mp4
+        S04E0012.mp4
+        S04E0013.mp4
+```
+
+</details>
+
+<details>
+  <summary>JoJo's Bizarre Adventure</summary>
+
+```
+├───Season 1
+│       S01E0001.mp4
+│       S01E0002.mp4
+│       S01E0003.mp4
+│       S01E0004.mp4
+│       S01E0005.mp4
+│       S01E0006.mp4
+│       S01E0007.mp4
+│       S01E0008.mp4
+│       S01E0009.mp4
+│       S01E0010.mp4
+│       S01E0011.mp4
+│       S01E0012.mp4
+│       S01E0013.mp4
+│       S01E0014.mp4
+│       S01E0015.mp4
+│       S01E0016.mp4
+│       S01E0017.mp4
+│       S01E0018.mp4
+│       S01E0019.mp4
+│       S01E0020.mp4
+│       S01E0021.mp4
+│       S01E0022.mp4
+│       S01E0023.mp4
+│       S01E0024.mp4
+│       S01E0025.mp4
+│       S01E0026.mp4
+│
+├───Season 1 - Re-Edited
+│       S01E01.mp4
+│       S01E02.mp4
+│       S01E03.mp4
+│
+├───Season 2
+│       S02E0001.mp4
+│       S02E0002.mp4
+│       S02E0003.mp4
+│       S02E0004.mp4
+│       S02E0005.mp4
+│       S02E0006.mp4
+│       S02E0007.mp4
+│       S02E0008.mp4
+│       S02E0009.mp4
+│       S02E0010.mp4
+│       S02E0011.mp4
+│       S02E0012.mp4
+│       S02E0013.mp4
+│       S02E0014.mp4
+│       S02E0015.mp4
+│       S02E0016.mp4
+│       S02E0017.mp4
+│       S02E0018.mp4
+│       S02E0019.mp4
+│       S02E0020.mp4
+│       S02E0021.mp4
+│       S02E0022.mp4
+│       S02E0023.mp4
+│       S02E0024.mp4
+│
+├───Season 2 - Battle in Egypt
+│       S02E25.mp4
+│       S02E26.mp4
+│       S02E27.mp4
+│       S02E28.mp4
+│       S02E29.mp4
+│       S02E30.mp4
+│       S02E31.mp4
+│       S02E32.mp4
+│       S02E33.mp4
+│       S02E34.mp4
+│       S02E35.mp4
+│       S02E36.mp4
+│       S02E37.mp4
+│       S02E38.mp4
+│       S02E39.mp4
+│       S02E40.mp4
+│       S02E41.mp4
+│       S02E42.mp4
+│       S02E43.mp4
+│       S02E44.mp4
+│       S02E45.mp4
+│       S02E46.mp4
+│       S02E47.mp4
+│       S02E48.mp4
+│
+├───Season 3
+│       S03E0001.mp4
+│       S03E0002.mp4
+│       S03E0003.mp4
+│       S03E0004.mp4
+│       S03E0005.mp4
+│       S03E0006.mp4
+│       S03E0007.mp4
+│       S03E0008.mp4
+│       S03E0009.mp4
+│       S03E0010.mp4
+│       S03E0011.mp4
+│       S03E0012.mp4
+│       S03E0013.mp4
+│       S03E0014.mp4
+│       S03E0015.mp4
+│       S03E0016.mp4
+│       S03E0017.mp4
+│       S03E0018.mp4
+│       S03E0019.mp4
+│       S03E0020.mp4
+│       S03E0021.mp4
+│       S03E0022.mp4
+│       S03E0023.mp4
+│       S03E0024.mp4
+│       S03E0025.mp4
+│       S03E0026.mp4
+│       S03E0027.mp4
+│       S03E0028.mp4
+│       S03E0029.mp4
+│       S03E0030.mp4
+│       S03E0031.mp4
+│       S03E0032.mp4
+│       S03E0033.mp4
+│       S03E0034.mp4
+│       S03E0035.mp4
+│       S03E0036.mp4
+│       S03E0037.mp4
+│       S03E0038.mp4
+│       S03E0039.mp4
+│
+└───Season 4
+        S04E0001.mp4
+        S04E0002.mp4
+        S04E0003.mp4
+        S04E0004.mp4
+        S04E0005.mp4
+        S04E0006.mp4
+        S04E0007.mp4
+        S04E0008.mp4
+        S04E0009.mp4
+        S04E0010.mp4
+        S04E0011.mp4
+        S04E0012.mp4
+        S04E0013.5.mp4
+        S04E0013.mp4
+        S04E0014.mp4
+        S04E0015.mp4
+        S04E0016.mp4
+        S04E0017.mp4
+        S04E0018.mp4
+        S04E0019.mp4
+        S04E0020.mp4
+        S04E0021.5.mp4
+        S04E0021.mp4
+        S04E0022.mp4
+        S04E0023.mp4
+        S04E0024.mp4
+        S04E0025.mp4
+        S04E0026.mp4
+        S04E0027.mp4
+        S04E0028.5.mp4
+        S04E0028.mp4
+        S04E0029.mp4
+        S04E0030.mp4
+        S04E0031.mp4
+        S04E0032.mp4
+        S04E0033.mp4
+        S04E0034.mp4
+        S04E0035.mp4
+        S04E0036.mp4
+        S04E0037.mp4
+        S04E0038.mp4
+        S04E0039.mp4
+```
+
+</details>
+
+<details>
+  <summary>Laid-Back Camp</summary>
+
+```
+├───Laid-Back Camp Movie
+│       Laid-Back Camp Movie.mp4
+│
+├───Season 1
+│       S01E0001.mp4
+│       S01E0002.mp4
+│       S01E0003.mp4
+│       S01E0004.mp4
+│       S01E0005.mp4
+│       S01E0006.mp4
+│       S01E0007.mp4
+│       S01E0008.mp4
+│       S01E0009.mp4
+│       S01E0010.mp4
+│       S01E0011.mp4
+│       S01E0012.mp4
+│
+├───Season 2
+│       S02E0001.mp4
+│       S02E0002.mp4
+│       S02E0003.mp4
+│       S02E0004.mp4
+│       S02E0005.mp4
+│       S02E0006.mp4
+│       S02E0007.mp4
+│       S02E0008.mp4
+│       S02E0009.mp4
+│       S02E0010.mp4
+│       S02E0011.mp4
+│       S02E0012.mp4
+│       S02E0013.mp4
+│
+└───Season 3
+        S03E0001.mp4
+        S03E0002.mp4
+        S03E0003.mp4
+        S03E0004.mp4
+        S03E0005.mp4
+        S03E0006.mp4
+        S03E0007.mp4
+        S03E0008.mp4
+        S03E0009.mp4
+        S03E0010.mp4
+        S03E0011.mp4
+        S03E0012.mp4
+        S03E13A.mp4
+        S03E13B.mp4
+        S03E13C.mp4
+```
+
+</details>
+
+<details>
+  <summary>Rurouni Kenshin</summary>
+
+```
+├───Season 1
+│       S01E0001.mp4
+│       S01E0002.mp4
+│       S01E0003.mp4
+│       S01E0004.mp4
+│       S01E0005.mp4
+│       S01E0006.mp4
+│       S01E0007.mp4
+│       S01E0008.mp4
+│       S01E0009.mp4
+│       S01E0010.mp4
+│       S01E0011.mp4
+│       S01E0012.mp4
+│       S01E0013.mp4
+│       S01E0014.mp4
+│       S01E0015.mp4
+│       S01E0016.mp4
+│       S01E0017.mp4
+│       S01E0018.mp4
+│       S01E0019.mp4
+│       S01E0020.mp4
+│       S01E0021.mp4
+│       S01E0022.mp4
+│       S01E0023.mp4
+│       S01E0024.mp4
+│
+└───Season 2
+        S02E0025.mp4
+        S02E0026.mp4
+        S02E0027.mp4
+        S02E0028.mp4
+        S02E0029.mp4
+        S02E0030.mp4
+        S02E0031.mp4
+```
+
+</details>
+
+<details>
+  <summary>That Time I Got Reincarnated As A Slime</summary>
+
+```
+├───Season 1
+│       S01E0001.mp4
+│       S01E0002.mp4
+│       S01E0003.mp4
+│       S01E0004.mp4
+│       S01E0005.mp4
+│       S01E0006.mp4
+│       S01E0007.mp4
+│       S01E0008.mp4
+│       S01E0009.mp4
+│       S01E0010.mp4
+│       S01E0011.mp4
+│       S01E0012.mp4
+│       S01E0013.mp4
+│       S01E0014.mp4
+│       S01E0015.mp4
+│       S01E0016.mp4
+│       S01E0017.mp4
+│       S01E0018.mp4
+│       S01E0019.mp4
+│       S01E0020.mp4
+│       S01E0021.mp4
+│       S01E0022.mp4
+│       S01E0023.mp4
+│       S01E0024.5.mp4
+│       S01E0024.mp4
+│
+├───Season 2
+│       S02E0024.9.mp4
+│       S02E0025.mp4
+│       S02E0026.mp4
+│       S02E0027.mp4
+│       S02E0028.mp4
+│       S02E0029.mp4
+│       S02E0030.mp4
+│       S02E0031.mp4
+│       S02E0032.mp4
+│       S02E0033.mp4
+│       S02E0034.mp4
+│       S02E0035.mp4
+│       S02E0036.5.mp4
+│       S02E0036.mp4
+│       S02E0037.mp4
+│       S02E0038.mp4
+│       S02E0039.mp4
+│       S02E0040.mp4
+│       S02E0041.mp4
+│       S02E0042.mp4
+│       S02E0043.mp4
+│       S02E0044.mp4
+│       S02E0045.mp4
+│       S02E0046.mp4
+│       S02E0047.mp4
+│       S02E0048.mp4
+│
+├───Season 3
+│       S03E0048.5.mp4
+│       S03E0049.mp4
+│       S03E0050.mp4
+│       S03E0051.mp4
+│       S03E0052.mp4
+│       S03E0053.mp4
+│       S03E0054.mp4
+│       S03E0055.mp4
+│       S03E0056.mp4
+│       S03E0057.mp4
+│       S03E0058.mp4
+│       S03E0059.mp4
+│       S03E0060.mp4
+│       S03E0061.mp4
+│       S03E0062.mp4
+│       S03E0063.mp4
+│       S03E0064.mp4
+│       S03E0065.5.mp4
+│       S03E0065.mp4
+│       S03E0066.mp4
+│       S03E0067.mp4
+│       S03E0068.mp4
+│       S03E0069.mp4
+│       S03E0070.mp4
+│       S03E0071.mp4
+│       S03E0072.mp4
+│
+├───That Time I Got Reincarnated as a Slime OAD
+│       E01.mp4
+│       E02.mp4
+│       E03.mp4
+│       E04.mp4
+│       E05.mp4
+│
+├───That Time I Got Reincarnated as a Slime the Movie Scarlet Bond
+│       That Time I Got Reincarnated as a Slime the Movie Scarlet Bond.mp4
+│
+└───That Time I Got Reincarnated as a Slime Visions of Coleus
+        E01.mp4
+        E02.mp4
+        E03.mp4
+```
+
+</details>
+
+<details>
+  <summary>Attack on Titan</summary>
+
+```
+├───Attack on Titan OADs
+│       E01.mp4
+│       E02.mp4
+│       E03.mp4
+│       E04.mp4
+│       E05.mp4
+│       E06.mp4
+│       E07.mp4
+│       E08.mp4
+│
+├───Season 2
+│       S02E0026.mp4
+│       S02E0027.mp4
+│       S02E0028.mp4
+│       S02E0029.mp4
+│       S02E0030.mp4
+│       S02E0031.mp4
+│       S02E0032.mp4
+│       S02E0033.mp4
+│       S02E0034.mp4
+│       S02E0035.mp4
+│       S02E0036.mp4
+│       S02E0037.mp4
+│
+├───Season 3
+│       S03E0038.mp4
+│       S03E0039.mp4
+│       S03E0040.mp4
+│       S03E0041.mp4
+│       S03E0042.mp4
+│       S03E0043.mp4
+│       S03E0044.mp4
+│       S03E0045.mp4
+│       S03E0046.mp4
+│       S03E0047.mp4
+│       S03E0048.mp4
+│       S03E0049.mp4
+│       S03E0050.mp4
+│       S03E0051.mp4
+│       S03E0052.mp4
+│       S03E0053.mp4
+│       S03E0054.mp4
+│       S03E0055.mp4
+│       S03E0056.mp4
+│       S03E0057.mp4
+│       S03E0058.mp4
+│       S03E0059.mp4
+│
+└───Season 4
+        S04E-SP1.mp4
+        S04E-SP2.mp4
+        S04E0060.mp4
+        S04E0061.mp4
+        S04E0062.mp4
+        S04E0063.mp4
+        S04E0064.mp4
+        S04E0065.mp4
+        S04E0066.mp4
+        S04E0067.mp4
+        S04E0068.mp4
+        S04E0069.mp4
+        S04E0070.mp4
+        S04E0071.mp4
+        S04E0072.mp4
+        S04E0073.mp4
+        S04E0074.mp4
+        S04E0075.mp4
+        S04E0076.mp4
+        S04E0077.mp4
+        S04E0078.mp4
+        S04E0079.mp4
+        S04E0080.mp4
+        S04E0081.mp4
+        S04E0082.mp4
+        S04E0083.mp4
+        S04E0084.mp4
+        S04E0085.mp4
+        S04E0086.mp4
+        S04E0087.mp4
+```
+
+</details>
+
 ## Select Metadata Language
 The plugin uses the metadata language that was set in Jellyfin. Refer to the Jellyfin documentation.
